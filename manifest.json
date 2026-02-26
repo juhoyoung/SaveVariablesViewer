@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "WoW LUA Viewer & Editor",
+  "version": "2.0",
+  "description": "LUA 파일을 브라우저에 드래그 앤 드롭하면 에디터 모드로 변환합니다.",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": ["file:///*/*.lua", "file:///*/*.txt"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
